@@ -41,7 +41,7 @@ export function Navbar() {
         </div>
       </nav>
       {open && (
-        <ul id="mobile-menu" className="border-t border-line bg-white px-5 py-3 lg:hidden">
+        <ul id="mobile-menu" className="absolute inset-x-0 top-full max-h-[calc(100svh-56px)] overflow-y-auto border-b border-t border-line bg-white px-5 py-3 shadow-lg md:max-h-[calc(100svh-72px)] lg:hidden">
           {NAV_LINKS.map((l) => (
             <li key={l.href}>
               <Link href={l.href} onClick={() => setOpen(false)} className={cn("block py-3 text-sm font-medium text-ink", isActive(l.href) && "text-brand")}>

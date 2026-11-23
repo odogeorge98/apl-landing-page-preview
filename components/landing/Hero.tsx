@@ -27,7 +27,7 @@ export function Hero() {
       aria-roledescription="carousel"
       aria-label="Academic Pavilion highlights"
       // Fills exactly one screen under the navbar (56px mobile / 72px desktop): slides + control strip, no scrolling needed.
-      className="flex font-brand h-[calc(100svh-56px)] min-h-[520px] flex-col md:h-[calc(100svh-72px)]"
+      className="flex font-brand h-[calc(100svh-56px)] min-h-[560px] flex-col md:h-[calc(100svh-72px)]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -56,7 +56,7 @@ export function Hero() {
               />
               <div className="absolute inset-0 bg-gradient-to-b from-navy/70 via-[#2a2670]/50 to-navy/80 md:from-navy/60 md:via-[#2a2670]/45" />
 
-              <div className="relative mx-auto flex h-full max-w-[1440px] flex-col items-start justify-center px-5 py-8 text-left md:items-center md:px-10 md:text-center lg:px-20">
+              <div className="relative mx-auto flex h-full max-w-[1440px] flex-col items-start justify-center px-5 pb-12 pt-8 text-left md:items-center md:px-10 md:pb-10 md:text-center lg:px-20">
                 <span className="rounded-md bg-lime px-3 py-1.5 text-[11px] font-bold uppercase tracking-wide text-ink md:border md:border-white/25 md:bg-brand/30 md:text-white md:backdrop-blur">
                   {s.tag}
                 </span>
